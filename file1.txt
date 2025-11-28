@@ -1,2 +1,5 @@
-file content in main branch
-
+<<<<<<< HEAD
+modified text in branch1
+=======
+modified text in branch1
+>>>>>>> branch1
